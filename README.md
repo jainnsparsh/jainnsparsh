@@ -15,12 +15,8 @@
 ## <img src="assets/ico-about.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; About me
 
 - 🎓 **CSE Undergrad @ ASET (Amity University, Noida)** — B.Tech in Computer Science (`2025 – 2029`), based in the **Greater Delhi Area**
-- 🧪 **Experiment-First Builder** — more interested in *"can we actually build this?"* than just knowing something exists, turning what I learn into prototypes, tools, and rabbit holes
 - 🤖 **AI & Software Exploration** — building and experimenting around **NLP**, **Retrieval-Augmented Generation (RAG)**, the **Claude API**, and **Microsoft Azure AI**
-- 🔍 **Beyond "It Works"** — focused on understanding *why* something works, *why* it breaks, and what happens when pushed a little further
-- 🎨 **Design & Visual Identity** — former **Graphic Design Core Team Member** at **United Service Institution of India MUN** (`Canva`, `CorelDraw`, conference branding & digital creatives)
 - 🛡️ **Certifications & Milestones** — **Adobe University Hackathon**, **Deloitte Australia Cyber Job Simulation**, **Microsoft Azure AI Essentials**, **Cloud to Console (Azure)**, and **Claude Academy**
-- 🌱 **Guiding Mantra** — *"Learn, unlearn, then relearn — and always rise and shine."*
 
 <br>
 
