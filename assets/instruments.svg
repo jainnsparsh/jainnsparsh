@@ -70,7 +70,7 @@
         </path>
         <circle cx="29" cy="37.8" r="1.4" fill="#0B1526"/>
       </g>
-      <text class="mono" x="88" y="34" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="1.4">ANALYSIS</text>
+      <text class="mono" x="88" y="34" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="1.4">AI &amp; BACKEND</text>
       <text class="sans" x="88" y="58" font-size="18.5" font-weight="800" fill="#F8FAFC">Python</text>
       <rect x="88" y="69" width="64" height="3" rx="1.5" fill="#3776AB"/>
       <rect x="155" y="69" width="26" height="3" rx="1.5" fill="#FFD43B"/>

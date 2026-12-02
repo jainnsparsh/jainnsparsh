@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 155" width="100%" role="img" aria-labelledby="foot-t foot-d">
-  <title id="foot-t">If you like looking under the hood</title>
-  <desc id="foot-d">Read the request. Find the reason. Make the system explain itself.</desc>
+  <title id="foot-t">Sparsh Jain — Learn, Unlearn, Relearn</title>
+  <desc id="foot-d">Learn, unlearn, then relearn — and always rise and shine. Sparsh Jain, CSE at ASET, Amity University Noida.</desc>
 
   <defs>
     <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -38,23 +38,23 @@
     <rect width="1000" height="155" fill="url(#ft-glow)"/>
 
     <!-- Eyebrow Pill -->
-    <g transform="translate(344, 24)">
-      <rect width="312" height="24" rx="12" fill="#0B1922" stroke="#53F6CE" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(328, 24)">
+      <rect width="344" height="24" rx="12" fill="#0B1922" stroke="#53F6CE" stroke-opacity="0.35" stroke-width="1"/>
       <circle cx="18" cy="12" r="3" fill="#53F6CE">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <text class="mono" x="164" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#53F6CE" letter-spacing="1.4">IF YOU LIKE LOOKING UNDER THE HOOD</text>
+      <text class="mono" x="180" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#53F6CE" letter-spacing="1.4">ENGINEERING · EXPERIMENTATION · “WHAT IF?”</text>
     </g>
 
     <!-- Core Closing Mantra -->
     <text class="sans" x="500" y="92" text-anchor="middle" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">
-      Read the request. <tspan fill="#38BDF8">Find the reason.</tspan> <tspan fill="#53F6CE">Make the system explain itself.</tspan>
+      Learn, unlearn, then relearn — <tspan fill="#53F6CE">and always rise and shine.</tspan>
     </text>
 
     <!-- Prompt Subline -->
     <g transform="translate(500, 124)">
-      <text class="mono" x="-6" y="0" text-anchor="middle" font-size="11.5" fill="#94A3B8" letter-spacing="1.4">SPARSH JAIN  ·  PERMISSION SENTINEL</text>
-      <rect class="blink" x="133" y="-10" width="7" height="12" rx="1" fill="#53F6CE"/>
+      <text class="mono" x="-6" y="0" text-anchor="middle" font-size="11.5" fill="#94A3B8" letter-spacing="1.4">SPARSH JAIN  ·  CSE @ ASET  ·  GREATER DELHI AREA</text>
+      <rect class="blink" x="206" y="-10" width="7" height="12" rx="1" fill="#53F6CE"/>
     </g>
 
     <!-- Animated Bottom Sweep -->

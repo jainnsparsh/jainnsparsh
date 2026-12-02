@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Animated introduction to Sparsh Jain, a curious computer science student exploring code, systems, security, and ideas" width="100%">
+<img src="assets/hero.svg" alt="Animated portfolio hero for Sparsh Jain — CSE @ ASET, Building with AI & Software, Engineering, experimentation & what if?" width="100%">
 
 <br><br>
 
-<a href="https://github.com/jainnsparsh"><img src="assets/btn-github.svg" height="44" alt="GitHub — Open the Case"></a>&nbsp;&nbsp;<a href="https://github.com/jainnsparsh?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="GitHub Repositories — Look Under the Hood"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn — Connect"></a>
+<a href="https://github.com/jainnsparsh"><img src="assets/btn-github.svg" height="44" alt="GitHub — Explore Profile"></a>&nbsp;&nbsp;<a href="https://github.com/jainnsparsh?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="GitHub Repositories — Look Under the Hood"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn — Connect"></a>&nbsp;&nbsp;<a href="mailto:ijainsparsh@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email — Say Hello"></a>
 
 </div>
 
@@ -12,19 +12,25 @@
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## <img src="assets/ico-question.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; The question I keep asking
+## <img src="assets/ico-about.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; About me
 
-I’m **Sparsh Jain**, a computer science student who likes turning curiosity into something people can inspect. I’m building **Permission Sentinel**, a cross-platform Android permission analysis project: its web experience examines APKs and manifests, then presents explainable risk signals through a deterministic rules engine. The project brings together a FastAPI/SQLite backend, a React/TypeScript dashboard, and a companion Android repository.
+- 🎓 **CSE Undergrad @ ASET (Amity University, Noida)** — B.Tech in Computer Science (`2025 – 2029`), based in the **Greater Delhi Area**
+- 🧪 **Experiment-First Builder** — more interested in *"can we actually build this?"* than just knowing something exists, turning what I learn into prototypes, tools, and rabbit holes
+- 🤖 **AI & Software Exploration** — building and experimenting around **NLP**, **Retrieval-Augmented Generation (RAG)**, the **Claude API**, and **Microsoft Azure AI**
+- 🔍 **Beyond "It Works"** — focused on understanding *why* something works, *why* it breaks, and what happens when pushed a little further
+- 🎨 **Design & Visual Identity** — former **Graphic Design Core Team Member** at **United Service Institution of India MUN** (`Canva`, `CorelDraw`, conference branding & digital creatives)
+- 🛡️ **Certifications & Milestones** — **Adobe University Hackathon**, **Deloitte Australia Cyber Job Simulation**, **Microsoft Azure AI Essentials**, **Cloud to Console (Azure)**, and **Claude Academy**
+- 🌱 **Guiding Mantra** — *"Learn, unlearn, then relearn — and always rise and shine."*
 
-> *No mystery score with no explanation. The interesting part is showing the evidence behind it.*
+<br>
 
 <div align="center">
-<img src="assets/inquiry-flow.svg" alt="What is this app asking for and does it make sense? Three-stage flow: Inspect APKs and manifests, evaluate with deterministic FastAPI and SQLite rules, and explain risk signals in React and TypeScript." width="100%">
+<img src="assets/experiment-loop.svg" alt="Engineering, experimentation & what if? Three-stage generalized flow: Spark & What if, Why it works & breaks, and Learn, Unlearn, Relearn." width="100%">
 </div>
 
 <br>
 
-## <img src="assets/ico-case.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Case file 01 — Permission Sentinel
+## <img src="assets/ico-case.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Featured project — Permission Sentinel
 
 <div align="center">
 
@@ -48,7 +54,7 @@ I’m **Sparsh Jain**, a computer science student who likes turning curiosity in
 
 <div align="center">
 
-<img src="assets/principles.svg" alt="Three building principles: Show the reasoning so security results are understandable, follow the request to investigate how software interacts with people and devices, and build across the stack from analysis logic and API/database to web and Android." width="100%">
+<img src="assets/principles.svg" alt="Three building principles: Can we build this, Beyond it works, and Learn, Unlearn, Relearn." width="100%">
 
 </div>
 
@@ -60,10 +66,10 @@ I’m **Sparsh Jain**, a computer science student who likes turning curiosity in
 
 <div align="center">
 
-<img src="assets/footer.svg" alt="If you like looking under the hood: Read the request. Find the reason. Make the system explain itself." width="100%">
+<img src="assets/footer.svg" alt="Engineering, experimentation & what if? Learn, unlearn, then relearn — and always rise and shine." width="100%">
 
 <br><br>
 
-<a href="https://github.com/jainnsparsh?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="GitHub repositories"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://github.com/jainnsparsh?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="GitHub repositories"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:ijainsparsh@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
 
 </div>
