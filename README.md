@@ -1,49 +1,68 @@
 <div align="center">
 
-# SPARSH JAIN
+<img src="assets/hero.svg" alt="Animated dark terminal hero for Sparsh Jain" width="100%">
 
-### Computer Science student building practical security tools
+<br>
 
 <a href="https://github.com/jainnsparsh">
-  <img src="https://img.shields.io/badge/GitHub-jainnsparsh-181717?style=for-the-badge&logo=github" alt="GitHub profile">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=700&color=3EE6FF&center=true&vCenter=true&repeat=true&width=680&height=36&lines=building+security+tools;understanding+systems;shipping+with+curiosity" alt="Animated tagline">
 </a>
-<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/">
-  <img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
-</a>
+
+<br><br>
+
+<a href="https://github.com/jainnsparsh"><img src="https://img.shields.io/badge/GitHub-jainnsparsh-101722?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
+<a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="https://img.shields.io/badge/LinkedIn-connect-101722?style=for-the-badge&logo=linkedin&logoColor=3ee6ff" alt="LinkedIn profile"></a>
 
 </div>
 
-## About
+<img src="assets/divider.svg" alt="" width="100%">
 
-I’m Sparsh, a computer science student interested in understanding how software works and building useful tools around that knowledge. My public work currently focuses on Android permissions, explainable security analysis, and full-stack applications.
+## `01` · about
 
-## Featured work
+I’m Sparsh, a computer science student building practical software and learning by taking systems apart. My public work currently centers on Android permission analysis and explainable security tooling.
 
-### [Permission Sentinel Web](https://github.com/jainnsparsh/Permission-Sentinel-Web)
+```text
+┌─ current signal ───────────────────────────────────────────────┐
+│  focus       Android security · full-stack applications         │
+│  style       local-first · explainable · curiosity-driven       │
+│  public work Permission Sentinel                                │
+└─────────────────────────────────────────────────────────────────┘
+```
 
-An Android APK and manifest permission auditor for the CyberCup Hackathon 6.0. It combines a deterministic rule engine with a local-first FastAPI and SQLite backend and a React/TypeScript dashboard to produce explainable risk scores.
+## `02` · selected work
 
-`TypeScript` `Python` `FastAPI` `SQLite` `React`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jainnsparsh/Permission-Sentinel-Web">🛡️ Permission Sentinel Web</a></h3>
+      <p>Android APK and manifest permission auditing with a deterministic rule engine, local-first FastAPI/SQLite backend, and React/TypeScript dashboard.</p>
+      <p><code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>React</code></p>
+      <a href="https://github.com/jainnsparsh/Permission-Sentinel-Web"><img src="https://img.shields.io/badge/view_code-3ee6ff?style=for-the-badge&logo=github&logoColor=071018&labelColor=101722" alt="View Permission Sentinel Web code"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jainnsparsh/Permission-Sentinel-Android">📱 Permission Sentinel Android</a></h3>
+      <p>The companion Android project in a cross-platform security analysis system for identifying potentially excessive app permissions and producing reports.</p>
+      <p><code>Android</code> <code>Python</code> <code>FastAPI</code> <code>React</code></p>
+      <a href="https://github.com/jainnsparsh/Permission-Sentinel-Android"><img src="https://img.shields.io/badge/view_code-00f5a0?style=for-the-badge&logo=github&logoColor=071018&labelColor=101722" alt="View Permission Sentinel Android code"></a>
+    </td>
+  </tr>
+</table>
 
-### [Permission Sentinel Android](https://github.com/jainnsparsh/Permission-Sentinel-Android)
+## `03` · toolkit
 
-The companion Android project for Permission Sentinel. It is part of a cross-platform security analysis system for identifying potentially excessive app permissions and producing detailed reports.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,fastapi,sqlite,android,git,github&theme=dark&perline=9" alt="Python, TypeScript, JavaScript, React, FastAPI, SQLite, Android, Git, and GitHub icons">
+</div>
 
-`Android` `Python` `FastAPI` `React`
-
-## Tools I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,fastapi,sqlite,android,git,github&perline=9" alt="Python, TypeScript, JavaScript, React, FastAPI, SQLite, Android, Git, and GitHub icons">
-</p>
-
-## Find me online
-
-- GitHub: [@jainnsparsh](https://github.com/jainnsparsh)
-- LinkedIn: [Sparsh Jain](https://www.linkedin.com/in/sparsh-jain-0a7b35383/)
+<img src="assets/divider.svg" alt="" width="100%">
 
 <div align="center">
 
-<sub>Always learning. Building carefully. Keeping things understandable.</sub>
+### Let’s build something that makes the black box smaller.
+
+<a href="https://github.com/jainnsparsh">GitHub</a> · <a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/">LinkedIn</a>
+
+<br><br>
+<sub>dark mode enabled · motion intentional · details matter</sub>
 
 </div>
