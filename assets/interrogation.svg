@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">Permission Interrogation — Sparsh Jain</title><desc id="desc">A vivid animated security case file. A scan beam passes across an Android app permission manifest beside the words What is this app asking for?</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101425"/><stop offset=".53" stop-color="#191431"/><stop offset="1" stop-color="#0B1820"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#53F6CE"/><stop offset=".5" stop-color="#59BCFF"/><stop offset="1" stop-color="#C07CFF"/></linearGradient>
+ <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#53F6CE" stop-opacity="0"/><stop offset=".5" stop-color="#53F6CE" stop-opacity=".55"/><stop offset="1" stop-color="#53F6CE" stop-opacity="0"/></linearGradient>
+ <radialGradient id="orb"><stop stop-color="#C07CFF" stop-opacity=".28"/><stop offset="1" stop-color="#C07CFF" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#DCE8FF" stroke-opacity=".045"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="470" rx="25" fill="url(#bg)"/><rect width="1200" height="470" rx="25" fill="url(#grid)"/>
+<ellipse cx="956" cy="230" rx="310" ry="230" fill="url(#orb)" filter="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="468" rx="24" fill="none" stroke="#A6B4D5" stroke-opacity=".25"/>
+<path d="M25 59H1175" stroke="#A6B4D5" stroke-opacity=".18"/>
+<circle cx="32" cy="30" r="5" fill="#FF6685"/><circle cx="50" cy="30" r="5" fill="#FFCA69"/><circle cx="68" cy="30" r="5" fill="#53F6CE"/>
+<text x="92" y="35" fill="#A6B4D5" font-family="monospace" font-size="13" letter-spacing="2">SPARSH JAIN  /  SECURITY FIELD NOTES</text>
+<text x="1140" y="35" text-anchor="end" fill="#53F6CE" font-family="monospace" font-size="12">CASE 001  ●  OPEN</text>
+<text x="62" y="121" fill="#FFCA69" font-family="monospace" font-size="13" letter-spacing="4">ANDROID PERMISSIONS, UNDER QUESTION</text>
+<text x="58" y="194" fill="#F3F3FF" font-family="Arial,sans-serif" font-size="52" font-weight="700">WHAT IS THIS APP</text>
+<text x="58" y="254" fill="#F3F3FF" font-family="Arial,sans-serif" font-size="52" font-weight="700">ASKING FOR<tspan fill="#53F6CE">?</tspan></text>
+<text x="62" y="302" fill="#B0B5CC" font-family="Arial,sans-serif" font-size="18">I build tools that make the answer easier to inspect.</text>
+<rect x="62" y="337" width="440" height="2" rx="1" fill="url(#accent)"/>
+<text x="62" y="372" fill="#A6B4D5" font-family="monospace" font-size="13" letter-spacing="1.4">COMPUTER SCIENCE STUDENT  ·  PERMISSION SENTINEL</text>
+<text x="62" y="418" fill="#69748F" font-family="monospace" font-size="11" letter-spacing="2">OBSERVE → EXPLAIN → UNDERSTAND</text>
+<!-- evidence card -->
+<g transform="translate(660 94)">
+ <rect width="478" height="317" rx="17" fill="#0A101B" fill-opacity=".91" stroke="#8994B5" stroke-opacity=".35"/>
+ <path d="M1 49H477" stroke="#8994B5" stroke-opacity=".22"/>
+ <circle cx="23" cy="24" r="4" fill="#FF6685"/><circle cx="38" cy="24" r="4" fill="#FFCA69"/>
+ <text x="55" y="28" fill="#A6B4D5" font-family="monospace" font-size="11" letter-spacing="1.5">PERMISSION SENTINEL / MANIFEST SCAN</text>
+ <text x="22" y="78" fill="#69748F" font-family="monospace" font-size="10">REQUEST</text><text x="231" y="78" fill="#69748F" font-family="monospace" font-size="10">WHY IT MATTERS</text>
+ <g font-family="monospace" font-size="13">
+  <rect x="17" y="92" width="444" height="46" rx="7" fill="#172031"/><circle cx="34" cy="115" r="5" fill="#FFCA69"/><text x="49" y="119" fill="#E7E9F5">CAMERA</text><text x="231" y="119" fill="#B0B5CC">context matters</text>
+  <rect x="17" y="146" width="444" height="46" rx="7" fill="#172031"/><circle cx="34" cy="169" r="5" fill="#FF6685"/><text x="49" y="173" fill="#E7E9F5">LOCATION</text><text x="231" y="173" fill="#B0B5CC">sensitive signal</text>
+  <rect x="17" y="200" width="444" height="46" rx="7" fill="#172031"/><circle cx="34" cy="223" r="5" fill="#53F6CE"/><text x="49" y="227" fill="#E7E9F5">NETWORK</text><text x="231" y="227" fill="#B0B5CC">review with evidence</text>
+ </g>
+ <rect x="17" y="265" width="444" height="35" rx="7" fill="#17382F" stroke="#53F6CE" stroke-opacity=".36"/>
+ <text x="31" y="287" fill="#53F6CE" font-family="monospace" font-size="11">RULES ENGINE</text><text x="444" y="287" fill="#C6FFE9" text-anchor="end" font-family="monospace" font-size="11">EXPLAINABLE SIGNALS</text>
+ <rect x="17" y="91" width="444" height="3" fill="url(#beam)" opacity=".7"><animate attributeName="y" values="91;245;91" dur="4.5s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
