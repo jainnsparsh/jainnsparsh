@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/interrogation.svg" alt="Permission Interrogation: an animated app security case file by Sparsh Jain" width="100%">
+<img src="assets/interrogation.svg" alt="Animated introduction to Sparsh Jain, a curious computer science student exploring code, systems, security, and ideas" width="100%">
 
 <br>
 
