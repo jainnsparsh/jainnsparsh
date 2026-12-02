@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 155" width="100%" role="img" aria-labelledby="foot-t foot-d">
+  <title id="foot-t">If you like looking under the hood</title>
+  <desc id="foot-d">Read the request. Find the reason. Make the system explain itself.</desc>
+
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0E1428"/>
+      <stop offset="100%" stop-color="#08131E"/>
+    </linearGradient>
+
+    <linearGradient id="ft-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#53F6CE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#53F6CE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="ft-glow" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#53F6CE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#53F6CE" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="ft-clip">
+      <rect width="1000" height="155" rx="20"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ft-clip)">
+    <rect width="1000" height="155" fill="url(#ft-bg)"/>
+    <rect width="1000" height="155" fill="url(#ft-glow)"/>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(344, 24)">
+      <rect width="312" height="24" rx="12" fill="#0B1922" stroke="#53F6CE" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="18" cy="12" r="3" fill="#53F6CE">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text class="mono" x="164" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#53F6CE" letter-spacing="1.4">IF YOU LIKE LOOKING UNDER THE HOOD</text>
+    </g>
+
+    <!-- Core Closing Mantra -->
+    <text class="sans" x="500" y="92" text-anchor="middle" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.3">
+      Read the request. <tspan fill="#38BDF8">Find the reason.</tspan> <tspan fill="#53F6CE">Make the system explain itself.</tspan>
+    </text>
+
+    <!-- Prompt Subline -->
+    <g transform="translate(500, 124)">
+      <text class="mono" x="-6" y="0" text-anchor="middle" font-size="11.5" fill="#94A3B8" letter-spacing="1.4">SPARSH JAIN  ·  PERMISSION SENTINEL</text>
+      <rect class="blink" x="133" y="-10" width="7" height="12" rx="1" fill="#53F6CE"/>
+    </g>
+
+    <!-- Animated Bottom Sweep -->
+    <rect y="152" width="160" height="3" fill="url(#ft-beam)">
+      <animate attributeName="x" values="-160;1000" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="153.5" rx="19.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+</svg>

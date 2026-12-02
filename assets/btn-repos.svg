@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 44" width="228" height="44" role="img" aria-label="GitHub Repositories">
+  <defs>
+    <linearGradient id="bg-rp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#131C31"/>
+    </linearGradient>
+    <linearGradient id="stroke-rp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="226.5" height="42.5" rx="11.5" fill="url(#bg-rp)" stroke="url(#stroke-rp)" stroke-width="1.3"/>
+  <!-- Repo Branch Icon -->
+  <g transform="translate(16, 12)" fill="none" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="5" cy="4" r="2.5"/>
+    <circle cx="5" cy="16" r="2.5"/>
+    <circle cx="15" cy="8" r="2.5"/>
+    <path d="M5 6.5 V13.5 M5 13 C5 10 15 12 15 10.5"/>
+  </g>
+  <text x="45" y="18.5" font-family="'JetBrains Mono', Consolas, monospace" font-size="9" font-weight="700" fill="#38BDF8" letter-spacing="1.2">REPOSITORIES</text>
+  <text x="45" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Look Under the Hood</text>
+  <path d="M201 22 H210 M206 18 L210 22 L206 26" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0,0;3,0;0,0" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+  </path>
+</svg>

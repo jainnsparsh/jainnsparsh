@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="100%" role="img" aria-labelledby="prin-t prin-d">
+  <title id="prin-t">How I think about building</title>
+  <desc id="prin-d">Three core engineering principles: show the reasoning, follow the request, and build across the stack.</desc>
+
+  <defs>
+    <linearGradient id="pr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0C1425"/>
+    </linearGradient>
+
+    <linearGradient id="pr-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111A2E"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <clipPath id="pr-clip">
+      <rect width="1000" height="220" rx="20"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#pr-clip)">
+    <rect width="1000" height="220" fill="url(#pr-bg)"/>
+
+    <!-- Card 1: Show the reasoning -->
+    <g transform="translate(24, 20)">
+      <rect width="304" height="180" rx="16" fill="url(#pr-card)" stroke="#53F6CE" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect width="304" height="3" rx="1.5" fill="#53F6CE"/>
+
+      <!-- Icon Dock -->
+      <g transform="translate(20, 22)">
+        <rect width="42" height="42" rx="10" fill="#0B2226" stroke="#53F6CE" stroke-opacity="0.4"/>
+        <circle cx="19" cy="19" r="7.5" fill="none" stroke="#53F6CE" stroke-width="1.8"/>
+        <line x1="24.5" y1="24.5" x2="31.5" y2="31.5" stroke="#53F6CE" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="19" cy="19" r="2.5" fill="#53F6CE">
+          <animate attributeName="r" values="2;3.6;2" dur="2.5s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <text class="mono" x="76" y="38" font-size="10.5" font-weight="700" fill="#53F6CE" letter-spacing="1.4">PRINCIPLE 01</text>
+      <text class="sans" x="76" y="59" font-size="17" font-weight="800" fill="#F8FAFC">Show the reasoning</text>
+
+      <text class="sans" x="20" y="95" font-size="13.5" fill="#CBD5E1">Useful security results should be</text>
+      <text class="sans" x="20" y="115" font-size="13.5" fill="#CBD5E1">understandable, not just alarming.</text>
+
+      <rect x="20" y="144" width="264" height="22" rx="6" fill="#0B1922"/>
+      <text class="mono" x="30" y="158.5" font-size="10" font-weight="700" fill="#6EE7B7" letter-spacing="0.9">TRANSPARENT EVIDENCE OVER FEAR</text>
+    </g>
+
+    <!-- Card 2: Follow the request -->
+    <g transform="translate(348, 20)">
+      <rect width="304" height="180" rx="16" fill="url(#pr-card)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect width="304" height="3" rx="1.5" fill="#38BDF8"/>
+
+      <!-- Icon Dock -->
+      <g transform="translate(20, 22)">
+        <rect width="42" height="42" rx="10" fill="#0B182B" stroke="#38BDF8" stroke-opacity="0.4"/>
+        <circle cx="21" cy="21" r="12" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4">
+          <animate attributeName="r" values="7;14;7" dur="3s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.6;0.1;0.6" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M13 21 H29 M24 16 L29 21 L24 26" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <text class="mono" x="76" y="38" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">PRINCIPLE 02</text>
+      <text class="sans" x="76" y="59" font-size="17" font-weight="800" fill="#F8FAFC">Follow the request</text>
+
+      <text class="sans" x="20" y="92" font-size="13.2" fill="#CBD5E1">Permissions are a concrete place to</text>
+      <text class="sans" x="20" y="111" font-size="13.2" fill="#CBD5E1">investigate how software interacts</text>
+      <text class="sans" x="20" y="130" font-size="13.2" fill="#CBD5E1">with people and devices.</text>
+
+      <rect x="20" y="144" width="264" height="22" rx="6" fill="#0B182B"/>
+      <text class="mono" x="30" y="158.5" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="0.9">INVESTIGATE HOW APPS INTERACT</text>
+    </g>
+
+    <!-- Card 3: Build across the stack -->
+    <g transform="translate(672, 20)">
+      <rect width="304" height="180" rx="16" fill="url(#pr-card)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect width="304" height="3" rx="1.5" fill="#A78BFA"/>
+
+      <!-- Icon Dock -->
+      <g transform="translate(20, 22)">
+        <rect width="42" height="42" rx="10" fill="#15132B" stroke="#A78BFA" stroke-opacity="0.4"/>
+        <path d="M11 16 L21 10.5 L31 16 L21 21.5 Z" fill="none" stroke="#53F6CE" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M11 22 L21 27.5 L31 22" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11 28 L21 33.5 L31 28" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+        </path>
+      </g>
+
+      <text class="mono" x="76" y="38" font-size="10.5" font-weight="700" fill="#A78BFA" letter-spacing="1.4">PRINCIPLE 03</text>
+      <text class="sans" x="76" y="59" font-size="17" font-weight="800" fill="#F8FAFC">Build across the stack</text>
+
+      <text class="sans" x="20" y="92" font-size="13.2" fill="#CBD5E1">Connects analysis logic, an API and</text>
+      <text class="sans" x="20" y="111" font-size="13.2" fill="#CBD5E1">database, a web interface, and an</text>
+      <text class="sans" x="20" y="130" font-size="13.2" fill="#CBD5E1">Android companion.</text>
+
+      <rect x="20" y="144" width="264" height="22" rx="6" fill="#15132B"/>
+      <text class="mono" x="30" y="158.5" font-size="10" font-weight="700" fill="#C4B5FD" letter-spacing="0.9">END-TO-END CONNECTED SYSTEM</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="19.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+</svg>
