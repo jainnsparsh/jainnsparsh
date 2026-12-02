@@ -37,7 +37,7 @@ An Android permission analysis project presented as a web experience and a compa
 ## 🧰 Tools in the project
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,fastapi,sqlite,android,git,github&theme=dark&perline=9" alt="Python, TypeScript, JavaScript, React, FastAPI, SQLite, Android, Git, and GitHub">
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,sqlite,android,git,github&theme=dark&perline=8" alt="Python, TypeScript, JavaScript, React, SQLite, Android, Git, and GitHub">
 
 <br>
 
@@ -49,12 +49,12 @@ An Android permission analysis project presented as a web experience and a compa
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=10131B)
 </div>
 
-## 📈 GitHub at a glance
+## 📈 Find my work on GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jainnsparsh&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=7C4DFF&title_color=58C8FF" alt="GitHub contribution summary for jainnsparsh" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainnsparsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58C8FF" alt="Languages in public repositories for jainnsparsh" width="41%">
+<a href="https://github.com/jainnsparsh?tab=repositories"><img src="https://img.shields.io/badge/VIEW-PUBLIC%20REPOSITORIES-7C4DFF?style=for-the-badge&logo=github&logoColor=white" alt="View public repositories"></a>
+<a href="https://github.com/jainnsparsh?tab=projects"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-00BFA6?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"></a>
 
 </div>
 
