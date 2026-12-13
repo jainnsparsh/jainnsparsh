@@ -1,8 +1,8 @@
 ### Sparsh Jain
 
-CSE Undergrad @ ASET, Amity University Noida (2025–2029) · Greater Delhi Area
+CSE Undergrad
 
-Engineering, experimentation, and *"what if?"* — exploring AI and software engineering to understand why systems work, why they break, and how to push them further.
+Engineering, AI and Software experimentation 
 
 [Repositories](https://github.com/jainnsparsh?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/sparsh-jain-0a7b35383/) · [Email](mailto:ijainsparsh@gmail.com)
 
