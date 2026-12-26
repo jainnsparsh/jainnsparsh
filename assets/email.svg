@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 56 21" width="168" height="63" role="img" aria-labelledby="title desc">
+  <title id="title">Email</title>
+  <desc id="desc">Email link.</desc>
+<defs>
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#100f27" d="M0 3h56v15h-56ZM1 2h54v17h-54ZM2 1h52v19h-52ZM3 0h50v21h-50Z"/>
+<path fill="#c66364" d="M1 3h54v14h-54ZM2 2h52v16h-52ZM3 1h50v18h-50Z"/>
+<path fill="#ffaf92" d="M1 3h54v12h-54ZM2 2h52v14h-52ZM3 1h50v16h-50Z"/>
+<path fill="#ffe5bd" d="M3 1h50v1h-50ZM2 2h1v11h-1Z"/>
+<rect x="4" y="17" width="48" height="1" fill="#c66364"/>
+<path fill="#100f27" d="M5 5h13v9h-13Z"/>
+<path fill="#ffaf92" d="M6 6h11v7h-11Z"/>
+<path fill="#100f27" d="M6 6h2v1h-2ZM8 7h1v1h-1ZM9 8h1v1h-1ZM10 9h3v1h-3ZM13 8h1v1h-1ZM14 7h1v1h-1ZM15 6h2v1h-2ZM6 12h1v1h-1ZM7 11h1v1h-1ZM8 10h1v1h-1ZM16 12h1v1h-1ZM15 11h1v1h-1ZM14 10h1v1h-1Z"/>
+<path fill="#100f27" d="M0 0h5v1h-5ZM0 1h1v1h-1ZM0 2h1v1h-1ZM0 3h4v1h-4ZM0 4h1v1h-1ZM0 5h1v1h-1ZM0 6h5v1h-5ZM6 0h1v1h-1ZM10 0h1v1h-1ZM6 1h2v1h-2ZM9 1h2v1h-2ZM6 2h1v1h-1ZM8 2h1v1h-1ZM10 2h1v1h-1ZM6 3h1v1h-1ZM8 3h1v1h-1ZM10 3h1v1h-1ZM6 4h1v1h-1ZM10 4h1v1h-1ZM6 5h1v1h-1ZM10 5h1v1h-1ZM6 6h1v1h-1ZM10 6h1v1h-1ZM13 0h3v1h-3ZM12 1h1v1h-1ZM16 1h1v1h-1ZM12 2h1v1h-1ZM16 2h1v1h-1ZM12 3h5v1h-5ZM12 4h1v1h-1ZM16 4h1v1h-1ZM12 5h1v1h-1ZM16 5h1v1h-1ZM12 6h1v1h-1ZM16 6h1v1h-1ZM18 0h3v1h-3ZM19 1h1v1h-1ZM19 2h1v1h-1ZM19 3h1v1h-1ZM19 4h1v1h-1ZM19 5h1v1h-1ZM18 6h3v1h-3ZM22 0h1v1h-1ZM22 1h1v1h-1ZM22 2h1v1h-1ZM22 3h1v1h-1ZM22 4h1v1h-1ZM22 5h1v1h-1ZM22 6h5v1h-5Z" transform="translate(22 6)" shape-rendering="geometricPrecision"/>
+</g>
+</svg>

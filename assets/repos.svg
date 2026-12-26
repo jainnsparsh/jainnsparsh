@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 58 21" width="174" height="63" role="img" aria-labelledby="title desc">
+  <title id="title">Repos</title>
+  <desc id="desc">Repos link.</desc>
+<defs>
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#100f27" d="M0 3h58v15h-58ZM1 2h56v17h-56ZM2 1h54v19h-54ZM3 0h52v21h-52Z"/>
+<path fill="#7856b6" d="M1 3h56v14h-56ZM2 2h54v16h-54ZM3 1h52v18h-52Z"/>
+<path fill="#c6afff" d="M1 3h56v12h-56ZM2 2h54v14h-54ZM3 1h52v16h-52Z"/>
+<path fill="#f4daff" d="M3 1h52v1h-52ZM2 2h1v11h-1Z"/>
+<rect x="4" y="17" width="50" height="1" fill="#7856b6"/>
+<path fill="#100f27" d="M5 6h12v8h-12ZM6 5h4v2h-4ZM6 14h10v1h-10ZM17 8h1v4h-1ZM16 12h1v2h-1Z"/>
+<path fill="#c6afff" d="M6 7h9v1h-9ZM8 9h9v1h-9ZM7 10h1v3h-1ZM16 10h1v2h-1ZM8 13h8v1h-8Z"/>
+<path fill="#100f27" d="M0 0h4v1h-4ZM0 1h1v1h-1ZM4 1h1v1h-1ZM0 2h1v1h-1ZM4 2h1v1h-1ZM0 3h4v1h-4ZM0 4h1v1h-1ZM2 4h1v1h-1ZM0 5h1v1h-1ZM3 5h1v1h-1ZM0 6h1v1h-1ZM4 6h1v1h-1ZM6 0h5v1h-5ZM6 1h1v1h-1ZM6 2h1v1h-1ZM6 3h4v1h-4ZM6 4h1v1h-1ZM6 5h1v1h-1ZM6 6h5v1h-5ZM12 0h4v1h-4ZM12 1h1v1h-1ZM16 1h1v1h-1ZM12 2h1v1h-1ZM16 2h1v1h-1ZM12 3h4v1h-4ZM12 4h1v1h-1ZM12 5h1v1h-1ZM12 6h1v1h-1ZM19 0h3v1h-3ZM18 1h1v1h-1ZM22 1h1v1h-1ZM18 2h1v1h-1ZM22 2h1v1h-1ZM18 3h1v1h-1ZM22 3h1v1h-1ZM18 4h1v1h-1ZM22 4h1v1h-1ZM18 5h1v1h-1ZM22 5h1v1h-1ZM19 6h3v1h-3ZM25 0h4v1h-4ZM24 1h1v1h-1ZM24 2h1v1h-1ZM25 3h3v1h-3ZM28 4h1v1h-1ZM28 5h1v1h-1ZM24 6h4v1h-4Z" transform="translate(22 6)" shape-rendering="geometricPrecision"/>
+</g>
+</svg>

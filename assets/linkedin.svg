@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 72 21" width="216" height="63" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn</title>
+  <desc id="desc">LinkedIn link.</desc>
+<defs>
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#100f27" d="M0 3h72v15h-72ZM1 2h70v17h-70ZM2 1h68v19h-68ZM3 0h66v21h-66Z"/>
+<path fill="#398e91" d="M1 3h70v14h-70ZM2 2h68v16h-68ZM3 1h66v18h-66Z"/>
+<path fill="#88edd3" d="M1 3h70v12h-70ZM2 2h68v14h-68ZM3 1h66v16h-66Z"/>
+<path fill="#c9f9dd" d="M3 1h66v1h-66ZM2 2h1v11h-1Z"/>
+<rect x="4" y="17" width="64" height="1" fill="#398e91"/>
+<path fill="#100f27" d="M6 4h11v11h-11Z"/>
+<path fill="#88edd3" d="M8 6h1v1h-1ZM8 8h1v5h-1ZM10 8h1v5h-1ZM11 9h1v1h-1ZM12 8h2v1h-2ZM14 9h1v4h-1Z"/>
+<path fill="#100f27" d="M0 0h1v1h-1ZM0 1h1v1h-1ZM0 2h1v1h-1ZM0 3h1v1h-1ZM0 4h1v1h-1ZM0 5h1v1h-1ZM0 6h5v1h-5ZM6 0h3v1h-3ZM7 1h1v1h-1ZM7 2h1v1h-1ZM7 3h1v1h-1ZM7 4h1v1h-1ZM7 5h1v1h-1ZM6 6h3v1h-3ZM10 0h1v1h-1ZM14 0h1v1h-1ZM10 1h2v1h-2ZM14 1h1v1h-1ZM10 2h2v1h-2ZM14 2h1v1h-1ZM10 3h1v1h-1ZM12 3h1v1h-1ZM14 3h1v1h-1ZM10 4h1v1h-1ZM13 4h2v1h-2ZM10 5h1v1h-1ZM13 5h2v1h-2ZM10 6h1v1h-1ZM14 6h1v1h-1ZM16 0h1v1h-1ZM20 0h1v1h-1ZM16 1h1v1h-1ZM19 1h1v1h-1ZM16 2h1v1h-1ZM18 2h1v1h-1ZM16 3h2v1h-2ZM16 4h1v1h-1ZM18 4h1v1h-1ZM16 5h1v1h-1ZM19 5h1v1h-1ZM16 6h1v1h-1ZM20 6h1v1h-1ZM22 0h5v1h-5ZM22 1h1v1h-1ZM22 2h1v1h-1ZM22 3h4v1h-4ZM22 4h1v1h-1ZM22 5h1v1h-1ZM22 6h5v1h-5ZM28 0h4v1h-4ZM28 1h1v1h-1ZM32 1h1v1h-1ZM28 2h1v1h-1ZM32 2h1v1h-1ZM28 3h1v1h-1ZM32 3h1v1h-1ZM28 4h1v1h-1ZM32 4h1v1h-1ZM28 5h1v1h-1ZM32 5h1v1h-1ZM28 6h4v1h-4ZM34 0h3v1h-3ZM35 1h1v1h-1ZM35 2h1v1h-1ZM35 3h1v1h-1ZM35 4h1v1h-1ZM35 5h1v1h-1ZM34 6h3v1h-3ZM38 0h1v1h-1ZM42 0h1v1h-1ZM38 1h2v1h-2ZM42 1h1v1h-1ZM38 2h2v1h-2ZM42 2h1v1h-1ZM38 3h1v1h-1ZM40 3h1v1h-1ZM42 3h1v1h-1ZM38 4h1v1h-1ZM41 4h2v1h-2ZM38 5h1v1h-1ZM41 5h2v1h-2ZM38 6h1v1h-1ZM42 6h1v1h-1Z" transform="translate(22 6)" shape-rendering="geometricPrecision"/>
+</g>
+</svg>
