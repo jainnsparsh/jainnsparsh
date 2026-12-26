@@ -43,6 +43,10 @@ I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceM
   </picture>
 </h3>
 
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
+</p>
+
 <details>
 <summary><img src="assets/chest.svg" width="26" align="absmiddle" alt=""> <strong>Design, events &amp; courses</strong></summary>
 
