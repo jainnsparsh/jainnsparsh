@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" width="72" height="72" role="img" aria-labelledby="title desc">
+  <title id="title">More about me</title>
+  <desc id="desc">A treasure chest with twinkling stars.</desc>
+<defs>
+<path id="star" d="M0 -4h1v3h1v1h3v1H2v1H1v3H0V2h-1V1h-3V0h3v-1h1Z"/>
+</defs>
+<style>
+
+  @media (prefers-reduced-motion: no-preference) {
+    .twinkle { animation: shine 3s ease-in-out infinite }
+    .lag { animation-delay: -1.5s }
+  }
+  @keyframes shine { 50% { opacity: .24 } }
+</style>
+<g shape-rendering="crispEdges">
+<path fill="#110e2b" d="M2 10h20v10h-20ZM4 8h16v14h-16ZM1 12h22v3h-22ZM3 9h18v12h-18ZM2 16h20v5h-20ZM5 7h14v2h-14Z"/>
+<path fill="#c5504b" d="M3 11h18v3h-18ZM4 10h16v3h-16ZM6 9h12v3h-12ZM3 16h18v4h-18ZM4 20h16v1h-16Z"/>
+<path fill="#ff935e" d="M5 9h14v1h-14ZM4 10h16v1h-16ZM3 11h18v1h-18ZM4 16h16v1h-16ZM7 17h10v1h-10Z"/>
+<path fill="#ffd473" d="M4 10h2v4h-2ZM6 9h2v5h-2ZM17 9h2v5h-2ZM19 10h1v4h-1ZM4 16h3v4h-3ZM17 16h3v4h-3ZM5 20h14v1h-14Z"/>
+<path fill="#ffe5a3" d="M5 10h2v2h-2ZM18 10h1v3h-1ZM5 16h1v3h-1ZM18 16h1v3h-1ZM7 9h9v1h-9Z"/>
+<path fill="#110e2b" d="M9 12H15V13H15V13H16V18H15V18H15V19H9V18H9V18H8V13H9V13H9Z"/>
+<path fill="#ffda68" d="M10 13H14V14H14V14H15V17H14V17H14V18H10V17H10V17H9V14H10V14H10Z"/>
+<path fill="#110e2b" d="M11 14h2v3h-2Z"/>
+<g fill="#ffce62" class="twinkle"><use xlink:href="#star" transform="translate(16 4) scale(0.8)"/><use xlink:href="#star" transform="translate(2 7) scale(0.5)"/></g>
+<g fill="#88ffe4" class="twinkle lag"><use xlink:href="#star" transform="translate(8 4) scale(0.5)"/><use xlink:href="#star" transform="translate(21 6) scale(0.35)"/></g>
+</g>
+</svg>
