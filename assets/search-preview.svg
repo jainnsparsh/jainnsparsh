@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" width="640" height="360">
+<title>Transcript search · illustrative example</title>
+<style>
+@media(prefers-reduced-motion:no-preference){#cursor{animation:seek 4s steps(18) infinite}#result{animation:show 4s steps(1) infinite}}
+@keyframes seek{0%,10%{transform:translateX(-85px)}50%,100%{transform:none}}
+@keyframes show{0%{opacity:.2}50%,100%{opacity:1}}
+</style>
+<rect width="160" height="90" fill="#181731"/>
+<path fill="#39345f" d="M0 0h160v21H0zM10 53h140v3H10z"/>
+<g font-family="monospace" font-size="12" font-weight="bold">
+<text x="9" y="15" fill="#84f9d5">FIND  /  meeting</text>
+<text x="9" y="39" fill="#fff1cf">"...the meeting..."</text>
+<path id="cursor" fill="#84f9d5" d="M98 48h6v13h-6z"/>
+<g id="result" fill="#84f9d5">
+<path d="M10 68h4v3h4v3h4v2h-4v3h-4v3h-4z"/>
+<text x="29" y="79">PLAY FROM 01:42</text>
+</g></g></svg>

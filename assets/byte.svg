@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 24" width="1600" height="96" shape-rendering="crispEdges">
+<title>Byte the cat on patrol</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#walk{animation:pace 30s steps(250) infinite}
+#feet{animation:step .45s steps(2) infinite alternate}
+#tail{animation:wave 1s steps(4) infinite alternate;transform-origin:5px 15px}
+}
+@keyframes pace{0%{transform:translateX(0)}48%,50%{transform:translateX(368px)}50.1%{transform:translateX(400px) scaleX(-1)}99.9%,100%{transform:translateX(32px) scaleX(-1)}}
+@keyframes step{to{transform:translateX(2px)}}
+@keyframes wave{to{transform:rotate(-24deg)}}
+</style>
+<path fill="#695896" d="M0 22h400v1H0z"/>
+<path fill="#84f9d5" d="M42 7h2v2h2v2h-2v2h-2v-2h-2V9h2zM128 13h2v2h-2zM340 7h2v2h-2z"/>
+<path fill="#ffab88" d="M267 8h2v2h2v2h-2v2h-2v-2h-2v-2h2zM77 4h2v2h-2zM374 14h2v2h-2z"/>
+<g id="walk" stroke="#bb97ee" fill="#211b40">
+<path id="tail" d="M9 15H6V9H4V7H2V13H4V17H9Z"/>
+<path d="M7 18v-6h3v-2h8V4h2v2h2v1h4V5h2V3h1v12h-3v3z"/>
+<path id="feet" d="M8 18v3h4v-3m7 0v3h4v-3"/>
+<path fill="#ffe7a3" stroke="none" d="M20 10h2v3h-2zM26 10h2v3h-2z"/>
+<path fill="#fa8a92" stroke="none" d="M23 13h2v1h-2zM16 15h5v2h-5z"/>
+</g></svg>

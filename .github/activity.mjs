@@ -2,6 +2,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 
+import {label} from './pixel.mjs';
 const query = `query {
   search(query:"author:jainnsparsh is:pr is:merged is:public", type:ISSUE) { issueCount }
   user(login:"jainnsparsh") {
@@ -38,28 +39,6 @@ for (const [i, day] of days.entries()) {
 if (response.errors || days.length < 365 || weeks.length > 54 || sum !== totalContributions)
   throw Error('Incomplete calendar');
 
-// Five-column pixel lettering stays crisp without external fonts.
-const font = {
-  A:'0e11111f111111', B:'1e11111e11111e', C:'0f10101010100f', D:'1e11111111111e',
-  E:'1f10101e10101f', F:'1f10101e101010', G:'0f10101311110f', H:'1111111f111111',
-  I:'0e04040404040e', J:'0702020212120c', K:'11121418141211', L:'1010101010101f',
-  M:'111b1515111111', N:'11191515131111', O:'0e11111111110e', P:'1e11111e101010',
-  R:'1e11111e141211', S:'0f10100e01011e', T:'1f040404040404', U:'1111111111110e',
-  V:'11111111110a04', Y:'11110a04040404', 0:'0e11131519110e', 1:'040c040404040e',
-  2:'0e11010204081f', 3:'1e01010e01011e', 4:'02060a121f0202', 5:'1f10101e01011e',
-  6:'0e10101e11110e', 7:'1f010204080808', 8:'0e11110e11110e', 9:'0e11110f01010e'
-};
-function label(text, cx, y, scale, color) {
-  let path = '';
-  [...text].forEach((ch, i) => {
-    if (ch === ' ') return;
-    font[ch].match(/../g).forEach((row, j) => {
-      for (let k = 0; k < 5; k++) if (parseInt(row,16) & (16 >> k))
-        path += `M${6*i+k} ${j}h1v1h-1Z`;
-    });
-  });
-  return `<path fill="${color}" transform="translate(${cx-(text.length*6-1)*scale/2} ${y}) scale(${scale})" d="${path}"/>`;
-}
 const period = days[0].date + ' to ' + days.at(-1).date;
 const summary = `${sum} contributions, ${active} active days, longest streak of ${streak} days. ${period}.`;
 const mint = '#84f9d5', peach = '#ffab88', cream = '#fff1cf';
@@ -87,37 +66,6 @@ for (let row = 0; row < 7; row++) {
 }
 const segments = ['#318083','#3fb59c','#50ccad','#64deba','#78f4d0',mint,cream].map((color,i) =>
   `<g class="snake" style="animation-delay:${((6-i)*.06).toFixed(2)}s"><rect width="7" height="7" fill="${color}"/>${i===6?'<path fill="#17152e" d="M1 2h2v3H1zM5 2h1v3H5z"/>':''}</g>`).join('\n');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 158" width="1440" height="474" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity</title><desc id="desc">${summary}</desc>
-<defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#222046"/><stop offset="1" stop-color="#101229"/></linearGradient></defs>
-<style>
-.snake,.bite{opacity:0}
-@media (prefers-reduced-motion:no-preference){
- .snake{animation:travel ${loop*.06}s steps(1) infinite,appear ${loop*.06}s linear infinite}
- .bite{animation:eat ${loop*.06}s linear infinite}
-}
-@keyframes travel{${frames.join('\n')}}
-@keyframes appear{0%,94%,100%{opacity:0}1%,91%{opacity:1}}
-@keyframes eat{0%,8%{opacity:1}12%,100%{opacity:0}}
-</style>
-<path fill="url(#night)" stroke="#70609c" stroke-width="2" d="M6 1H474V3H477V6H479V152H477V155H474V157H6V155H3V152H1V6H3V3H6Z"/>
-<path fill="#655780" d="M20 17h129v1H20zM331 17h129v1H331zM163 32h1v32h-1zM316 32h1v32h-1z"/>
-<path fill="${peach}" d="M159 13h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
-<path fill="${mint}" d="M319 13h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
-${label('GITHUB ACTIVITY',240,12,1.48,cream)}
-${numbers}
-<g shape-rendering="crispEdges">
-${cells.join('\n')}
-${segments}
-</g>
-${label('LAST YEAR',65,142,1.1,'#bcb3eb')}
-${label('LESS',345,142,1,'#bcb3eb')}
-${Object.values(colors).map((c,i)=>`<rect x="${366+i*10}" y="142" width="7" height="7" fill="${c}"/>`).join('')}
-${label('MORE',435,142,1,'#bcb3eb')}
-</svg>\n`;
-writeFileSync('assets/activity.svg', svg);
-console.log(summary);
-
 // Public original repositories only. Language weights use code bytes reported by GitHub.
 const repos = response.data.user.repositories;
 const merged = response.data.search.issueCount;
@@ -133,9 +81,19 @@ const palette = [mint, '#c7acff', peach];
 const description = metrics.map(([n,k]) => n+' '+k).join(', ') + '. Top languages by bytes: ' +
   top.map(([k,n]) => k+' '+(100*n/total).toFixed(1)+'%').join(', ');
 const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;');
-const panel = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 124" width="1440" height="372" role="img">
-<title>Developer analytics</title><desc>${escape(description)}</desc>
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 252" width="1440" height="756" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity and developer stats</title><desc id="desc">${summary} ${escape(description)}</desc>
+<defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#222046"/><stop offset="1" stop-color="#101229"/></linearGradient></defs>
 <style>
+.snake,.bite{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+ .snake{animation:travel ${loop*.06}s steps(1) infinite,appear ${loop*.06}s linear infinite}
+ .bite{animation:eat ${loop*.06}s linear infinite}
+}
+@keyframes travel{${frames.join('\n')}}
+@keyframes appear{0%,94%,100%{opacity:0}1%,91%{opacity:1}}
+@keyframes eat{0%,8%{opacity:1}12%,100%{opacity:0}}
+
 @media (prefers-reduced-motion:no-preference){
  .meter{animation:fill 8s steps(20) infinite;transform-box:fill-box;transform-origin:left}
  .spark{animation:pulse 2s ease-in-out infinite}
@@ -143,20 +101,35 @@ const panel = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 124" wid
 @keyframes fill{0%{transform:scaleX(.08)}18%,100%{transform:scaleX(1)}}
 @keyframes pulse{50%{opacity:.3}}
 </style>
-<path fill="#161635" stroke="#625785" stroke-width="2" d="M6 1H474V4H479V120H474V123H6V120H1V4H6Z"/>
-<path fill="#574779" d="M19 16h127v1H19zM334 16h127v1H334zM163 32h1v77h-1zM316 32h1v77h-1z"/>
+<path fill="url(#night)" stroke="#70609c" stroke-width="2" d="M6 1H474V3H477V6H479V246H477V249H474V251H6V249H3V246H1V6H3V3H6Z"/>
+<path fill="#655780" d="M20 17h129v1H20zM331 17h129v1H331zM163 32h1v32h-1zM316 32h1v32h-1z"/>
+<path fill="${peach}" d="M159 13h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+<path fill="${mint}" d="M319 13h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+${label('GITHUB ACTIVITY',240,12,1.48,cream)}
+${numbers}
+<g shape-rendering="crispEdges">
+${cells.join('\n')}
+${segments}
+</g>
+${label('LAST YEAR',65,142,1.1,'#bcb3eb')}
+${label('LESS',345,142,1,'#bcb3eb')}
+${Object.values(colors).map((c,i)=>`<rect x="${366+i*10}" y="142" width="7" height="7" fill="${c}"/>`).join('')}
+${label('MORE',435,142,1,'#bcb3eb')}
+<g transform="translate(0 149)">
+<path fill="#574779" d="M19 16h127v1H19zM334 16h127v1H334zM163 32h1v57h-1zM316 32h1v57h-1z"/>
 <path class="spark" fill="#ffc585" d="M154 12h2v3h3v2h-3v3h-2v-3h-3v-2h3zM324 12h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
 ${label('DEVELOPER STATS',240,11,1.45,cream)}
 ${metrics.map(([n,k],i) => {
   const x=86+154*i, color=palette[i];
   const [lang,bytes]=top[i] ?? ['',0];
   const share=bytes ? bytes/total : 0;
-  return label(String(n),x+1,32,3,'#653c77') + label(String(n),x,30,3,color) +
-    label(k,x,58,1.26,cream) + (!lang ? '' : `
-<text x="${x}" y="89" fill="${color}" font-family="monospace" font-weight="bold" font-size="11" text-anchor="middle">${escape(lang)} ${(100*share).toFixed(1)}%</text>
-<rect x="${x-60}" y="98" width="120" height="8" fill="#37325d"/>
-<rect class="meter" x="${x-60}" y="98" width="${(120*share).toFixed(2)}" height="8" fill="${color}"/>`);
+  return label(String(n),x+1,30,2.5,'#653c77') + label(String(n),x,28,2.5,color) +
+    label(k,x,51,1.45,cream) + (!lang ? '' : `
+<text x="${x}" y="79" fill="${color}" font-family="monospace" font-weight="bold" font-size="12" text-anchor="middle">${escape(lang)} ${(100*share).toFixed(1)}%</text>
+<rect x="${x-60}" y="85" width="120" height="8" fill="#37325d"/>
+<rect class="meter" x="${x-60}" y="85" width="${(120*share).toFixed(2)}" height="8" fill="${color}"/>`);
 }).join('\n')}
+</g>
 </svg>\n`;
-writeFileSync('assets/analytics.svg',panel);
-console.log(description);
+writeFileSync('assets/activity.svg',svg);
+console.log(summary,description);

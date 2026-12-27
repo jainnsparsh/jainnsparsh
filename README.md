@@ -8,7 +8,7 @@
   <a href="mailto:ijainsparsh@gmail.com"><img src="assets/email.svg" height="28" alt="Email Sparsh"></a>
 </p>
 
-I'm **Sparsh Jain**, a computer science undergrad. Most of my experiments start with *“Can we actually build this?”* For TraceMind, the next question was *“What happens at 5,000 records?”*
+<img src="assets/player.svg" width="100%" alt="Sparsh Jain · Computer science undergrad building AI search and Android tools">
 
 <table>
   <tr>
@@ -19,7 +19,12 @@ I'm **Sparsh Jain**, a computer science undergrad. Most of my experiments start 
           <img src="assets/tracemind.svg" width="100%" alt="TraceMind AI · View code">
         </picture>
       </a>
-      <p>Search a recording like a document. I built timestamped transcript search and a graph view that grouped 5,000 synthetic records into seven clusters.</p>
+      <p>I built transcript search that jumps to the exact moment in a recording.</p>
+      <details>
+        <summary>Preview search</summary>
+        <img src="assets/search-preview.svg" width="100%" alt="Illustration of a transcript match at 01:42 and the playback cursor jumping to it">
+        <p>My graph view also grouped 5,000 synthetic records into seven clusters.</p>
+      </details>
       <a href="https://github.com/Rohankhulbe61/TraceMindAI/pull/31">Transcript search ↗</a>
     </td>
     <td width="50%" valign="top">
@@ -29,29 +34,32 @@ I'm **Sparsh Jain**, a computer science undergrad. Most of my experiments start 
           <img src="assets/permission-sentinel.svg" width="100%" alt="Permission Sentinel · View code">
         </picture>
       </a>
-      <p>Why would a calculator need your microphone? Our CyberCup team built an Android permission auditor in 24 hours to flag mismatches like this.</p>
+      <p>Why does a calculator need a mic? Our team built an Android auditor in 24 hours.</p>
+      <details>
+        <summary>Preview audit</summary>
+        <img src="assets/audit-preview.svg" width="100%" alt="Illustration of ShadyCalc requesting microphone access, flagged for review">
+        <p>We built this at CyberCup to spot permissions that don’t fit an app’s purpose.</p>
+      </details>
       <a href="https://github.com/jainnsparsh/Permission-Sentinel-Web/blob/main/sample_fixtures/shady_calc_manifest.xml#L14-L19">Inspect ShadyCalc ↗</a>
     </td>
   </tr>
 </table>
 
-<h3>
+<a href="https://jainnsparsh.github.io/jainnsparsh/"><img src="assets/byte.svg" width="100%" alt="Follow Byte the cat into my pixel room"></a>
+
+<p>
   <picture>
     <source media="(max-width: 640px)" srcset="assets/stack-compact.svg">
     <img src="assets/stack.svg" width="100%" alt="Tech stack · Python, FastAPI, SQLite, FFmpeg, Azure, TypeScript, React, Tailwind CSS, Vite and Git">
   </picture>
-</h3>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
 </p>
 
 <p align="center">
-  <img src="assets/analytics.svg" width="100%" alt="Developer stats · Public non-fork repositories, merged public PRs, stars and top languages by code bytes">
+  <img src="assets/activity.svg" width="100%" alt="GitHub activity and contribution snake · Contributions, active days and longest streak over the past year · Developer stats including public original repos, merged public PRs, stars and languages by code bytes">
 </p>
 
 <p align="center">
-  <a href="https://jainnsparsh.github.io/jainnsparsh/"><img src="assets/mascot.svg" width="144" alt="Byte the cat walking across the rooftop"><br><strong>Explore my pixel room ↗</strong></a><br>
+  <a href="https://jainnsparsh.github.io/jainnsparsh/"><strong>Explore my pixel room ↗</strong></a><br>
   <sub>Find Byte on the monitor · Delhi weather via <a href="https://open-meteo.com/">Open-Meteo</a></sub>
 </p>
 
