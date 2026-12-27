@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#282146,transparent 70%),#0b0d20;color:#fff0da;font:16px/1.55 system-ui,sans-serif}
+main{width:min(1040px,94%);margin:2vh auto}
+header,nav,.bar,footer,#play{display:flex;align-items:center;justify-content:space-between;gap:10px;font: bold 15px/1.6 monospace}
+a{color:#88efd6;text-underline-offset:4px}
+header a{text-decoration:none}
+header,.bar,footer{padding:14px 0;color:#c3b7dc}
+#room,#yard{position:relative}
+img{display:block;width:100%;height:auto}
+button,select{cursor:pointer;border:0;background:none;color:inherit;font:inherit}
+select{background:#26213e;color:#ffc293;padding:4px}
+#room button,#catch{position:absolute}
+#room button:hover,:focus-visible{outline:2px dashed #ffe2a5;outline-offset:2px}
+.monitor{left:71%;top:39%;width:20%;height:48%}
+.coffee{left:60%;top:70%;width:8%;height:21%}
+.plant{right:0;bottom:9%;width:8%;height:33%}
+#cat{left:72%;top:16%;width:17%;height:22%}
+#play img{width:88px}
+#play,button:hover{color:#ffbc92}
+nav{gap:6px}
+nav button{flex:1;color:#dacaf6;padding:10px 0;background:#312953;box-shadow:inset 0 -4px #191533;border:1px solid #655386}
+nav button.active{background:#85e8ce;color:#151330;box-shadow:inset 0 -4px #479995}
+section:not(#room){margin-top:18px;padding:20px;background:#19182f;border:2px solid #423964}
+#Projects:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:0;border:none;background:none}
+article{background:#19182f;border:1px solid #514370;padding:12px;display:flex;flex-direction:column}
+article p{flex:1;color:#dad6ed}
+article a:first-child:hover{filter:brightness(1.2)}
+h2{font: bold 23px monospace;color:#ffbc92;margin:0}
+footer{font-size:12px;font-weight:400}
+#yard{height:190px;background:linear-gradient(#18183a66,#151230aa),url(assets/after-hours.svg) center/cover}
+#catch{width:96px;height:54px;background:#241b42;border:2px solid #a08ed7}
+@media(max-width:720px){
+ header,nav,.bar{font-size:12px;gap:3px}
+ header{flex-wrap:wrap}
+ #Projects:not([hidden]){grid-template-columns:1fr}
+ #play img{width:52px}
+ #play{font-size:12px;gap:2px}
+ footer{flex-wrap:wrap}
+}

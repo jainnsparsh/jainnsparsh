@@ -2,7 +2,7 @@ name: Refresh GitHub activity
 on:
   schedule:
     # India time: dawn, daylight, sunset and night.
-    - cron: '30 0,4,11,14 * * *'
+    - cron: '30 * * * *'
     - cron: '23 2 * * *'
     # Retry later if GitHub skips or delays the first scheduled run.
     - cron: '37 6 * * *'
@@ -32,10 +32,12 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Render contribution calendar
+        if: github.event.schedule != '30 * * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/activity.mjs
       - name: Publish changed artwork
+        if: github.event.schedule != '30 * * * *'
         run: |
           git add -- assets/activity.svg assets/analytics.svg
           if git diff --cached --quiet; then exit 0; fi
