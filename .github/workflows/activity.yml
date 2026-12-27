@@ -2,6 +2,8 @@ name: Refresh GitHub activity
 on:
   schedule:
     - cron: '23 2 * * *'
+    # Retry later if GitHub skips or delays the first scheduled run.
+    - cron: '37 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -13,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Render contribution calendar
         env:
           GH_TOKEN: ${{ github.token }}
