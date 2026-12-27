@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sparsh Jain · AI and software engineering">
+  <a href="https://jainnsparsh.github.io/jainnsparsh/"><img src="assets/banner.svg" width="100%" alt="Sparsh Jain · AI and software engineering · Enter the interactive pixel room"></a>
 </p>
 
 <p align="center">
@@ -49,6 +49,11 @@ I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceM
 
 <p align="center">
   <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
+</p>
+
+<p align="center">
+  <a href="https://jainnsparsh.github.io/jainnsparsh/"><img src="assets/mascot.svg" width="144" alt="Byte the cat walking across the rooftop"><br><strong>Explore my pixel room ↗</strong></a><br>
+  <sub>Find Byte on the monitor · Delhi weather via <a href="https://open-meteo.com/">Open-Meteo</a></sub>
 </p>
 
 <details>
