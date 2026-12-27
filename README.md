@@ -51,10 +51,6 @@ I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceM
   <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/cabinet.svg" width="100%" alt="Achievement cabinet · USI-MUN design, DeepLearning.AI coursework, Building with the Claude API and Azure AI Essentials"></a>
-</p>
-
 <details>
 <summary><img src="assets/chest.svg" width="26" align="absmiddle" alt=""> <strong>Design, events &amp; courses</strong></summary>
 
