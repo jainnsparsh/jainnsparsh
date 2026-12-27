@@ -43,11 +43,11 @@ I'm **Sparsh Jain**, a computer science undergrad. Most of my experiments start 
 </h3>
 
 <p align="center">
-  <img src="assets/analytics.svg" width="100%" alt="Developer stats · Public non-fork repositories, merged public PRs, stars and top languages by code bytes">
+  <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
+  <img src="assets/analytics.svg" width="100%" alt="Developer stats · Public non-fork repositories, merged public PRs, stars and top languages by code bytes">
 </p>
 
 <p align="center">
