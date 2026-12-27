@@ -26,9 +26,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- assets/banner.svg assets/player.svg
+          git add -- assets/banner.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Change skyline for India time" -- assets/banner.svg assets/player.svg
+            git commit -m "Change skyline for India time" -- assets/banner.svg
             git push origin HEAD:main
           fi
       - name: Render contribution calendar

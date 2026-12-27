@@ -8,8 +8,6 @@
   <a href="mailto:ijainsparsh@gmail.com"><img src="assets/email.svg" height="28" alt="Email Sparsh"></a>
 </p>
 
-<img src="assets/player.svg" width="100%" alt="Sparsh Jain · Computer science undergrad building AI search and Android tools">
-
 <table>
   <tr>
     <td width="50%" valign="top">
