@@ -4,9 +4,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sparsh Jain · Pixel room</title>
 <link rel="icon" href="assets/chest.svg">
-<link rel="stylesheet" href="room.css">
+<link rel="stylesheet" href="room.css?v=2">
 <main>
-<header><a href="https://github.com/jainnsparsh">@jainnsparsh</a><span id="clock"></span><a href="https://open-meteo.com/" id="weather" title="Weather by Open-Meteo">Delhi</a></header>
+<header><a href="https://github.com/jainnsparsh"><span class="led"></span> @jainnsparsh</a><span id="clock"></span><a href="https://open-meteo.com/" id="weather" title="Weather by Open-Meteo">Delhi</a></header>
 <section id="room" aria-label="Interactive desk">
 <img id="scene" width="480" height="168" src="assets/banner.svg" alt="Sparsh Jain, AI and software engineering">
 <button data-tab="Projects" class="monitor" aria-label="Computer — projects"></button>
@@ -14,21 +14,51 @@
 <button data-tab="About" class="coffee" aria-label="Coffee — about Sparsh"></button>
 <button data-tab="Skills" class="plant" aria-label="Plant — skills"></button>
 </section>
-<div class="bar"><label>Season <select id="season"><option value="">Auto</option><option>Spring</option><option>Summer</option><option>Monsoon</option><option>Autumn</option><option>Winter</option><option>New Year</option></select></label>
+<div class="bar"><label>Sky <select id="sky"><option value="">Live</option><option>Dawn</option><option>Day</option><option>Sunset</option><option>Night</option></select></label><label>Season <select id="season"><option value="">Auto</option><option>Spring</option><option>Summer</option><option>Monsoon</option><option>Autumn</option><option>Winter</option><option>New Year</option></select></label>
 <button id="play" aria-label="Play with Byte"><img src="assets/mascot.svg" alt="Byte">Play</button>
 <button id="motion" aria-label="Toggle room effects">Motion on</button></div>
-<nav aria-label="Portfolio"><button data-tab="Projects">Projects</button><button data-tab="Skills">Skills</button><button data-tab="About">About</button><button data-tab="Contact">Contact</button></nav>
+<nav aria-label="Portfolio"><button data-tab="Projects">Projects</button><button data-tab="Skills">Skills</button><button data-tab="Activity">Activity</button><button data-tab="About">About</button><button data-tab="Contact">Contact</button></nav>
 <section id="Projects">
 <article><a href="https://github.com/Rohankhulbe61/TraceMindAI"><img src="assets/tracemind.svg" alt="TraceMind AI · View code"></a>
-<p>Search a recording like a document. I built timestamped transcript search and a graph view that grouped 5,000 synthetic records into seven clusters.</p><a href="https://github.com/Rohankhulbe61/TraceMindAI/pull/31">Transcript search ↗</a></article>
+<p>Search a recording like a document. I built timestamped transcript search and a graph view that grouped 5,000 synthetic records into seven clusters.</p><a href="https://github.com/Rohankhulbe61/TraceMindAI/pull/31">Transcript search ↗</a>
+<details><summary>Try transcript search</summary>
+<img src="assets/search-preview.svg" alt="Playback cursor moving to a match">
+<label>Search a sample recording<input id="query" type="search" value="meeting"></label>
+<div id="matches" aria-live="polite"></div>
+<progress id="timeline" max="180" value="102"></progress>
+<output id="cue"></output></details></article>
 <article><a href="https://github.com/jainnsparsh/Permission-Sentinel-Web"><img src="assets/permission-sentinel.svg" alt="Permission Sentinel · View code"></a>
-<p>Why would a calculator need a microphone? Our CyberCup team built an Android permission auditor in 24 hours to flag mismatches like this.</p><a href="https://github.com/jainnsparsh/Permission-Sentinel-Web/blob/main/sample_fixtures/shady_calc_manifest.xml">Inspect ShadyCalc ↗</a></article>
+<p>Why would a calculator need a microphone? Our CyberCup team built an Android permission auditor in 24 hours to flag mismatches like this.</p><a href="https://github.com/jainnsparsh/Permission-Sentinel-Web/blob/main/sample_fixtures/shady_calc_manifest.xml">Inspect ShadyCalc ↗</a>
+<details><summary>Try a permission audit</summary>
+<img src="assets/audit-preview.svg" alt="A microphone request flagged for review">
+<label>Sample app <select id="app"><option>Calculator</option><option>Voice recorder</option><option>Camera</option></select></label>
+<fieldset><legend>Requested permissions</legend>
+<label><input type="checkbox" checked value="Microphone"> Microphone</label>
+<label><input type="checkbox" value="Camera"> Camera</label>
+<label><input type="checkbox" value="Contacts"> Contacts</label></fieldset>
+<output id="audit"></output><small>Illustrative rules based on the app’s main function.</small></details></article>
 </section>
+<section hidden id="Activity">
+<a href="https://github.com/jainnsparsh"><img id="stats" src="assets/activity.svg" alt="GitHub contributions, snake, developer stats and languages"></a>
+<p id="summary"></p></section>
 <section hidden id="Skills"><picture><source media="(max-width:640px)" srcset="assets/stack-compact.svg"><img src="assets/stack.svg" alt="Python, FastAPI, SQLite, FFmpeg, Azure, TypeScript, React, Tailwind, Vite, Git"></picture></section>
-<section hidden id="About"><h2>Hey, I’m Sparsh.</h2><p>I’m a computer science undergrad who likes asking “Can we actually build this?” I experiment with AI and software, from searching speech to explaining app permissions. I also worked on the visual identity of USI-MUN 4.0.</p><a href="https://github.com/jainnsparsh">Explore my GitHub ↗</a></section>
-<section hidden id="Contact"><h2>What are you building?</h2><p><a href="mailto:ijainsparsh@gmail.com">ijainsparsh@gmail.com</a> · <a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/">LinkedIn ↗</a></p></section>
+<section hidden id="About"><h2 id="hello">Hey, I’m Sparsh.</h2><p>I’m a computer science undergrad who likes asking “Can we actually build this?” I experiment with AI and software, from searching speech to explaining app permissions. I also worked on the visual identity of USI-MUN 4.0.</p><a href="https://github.com/jainnsparsh">Explore my GitHub ↗</a>
+<details><summary><img src="assets/chest.svg" alt=""> Project links, design &amp; courses</summary>
+<ul><li><b>TraceMind AI</b> · <a href="https://github.com/Rohankhulbe61/TraceMindAI/pull/33">Graph view ↗</a>, <a href="https://github.com/Rohankhulbe61/TraceMindAI/blob/main/docs/graph-scalability/README.md">benchmark ↗</a> and <a href="https://github.com/Rohankhulbe61/TraceMindAI/pulls?q=is%3Apr+author%3Ajainnsparsh+is%3Amerged">my merged PRs ↗</a></li>
+<li><b>Permission Sentinel</b> · <a href="https://github.com/jainnsparsh/Permission-Sentinel-Android">Android project ↗</a> and <a href="https://www.linkedin.com/feed/update/urn:li:activity:7517094760227057664/">CyberCup story ↗</a></li>
+<li><b>Design</b> · I worked on the <a href="https://www.linkedin.com/feed/update/urn:li:activity:7523708879679954944/">visual identity for USI-MUN 4.0 ↗</a> as core graphics designer and a member of the secretariat.</li>
+<li><b>Hackathons</b> · Surakshit Bharat Innovation Challenge 2026, Amity CyberCup 6.0 and Adobe University Hackathon</li>
+<li><b>Machine learning</b> · <a href="https://www.coursera.org/account/accomplishments/verify/RMD7T5JUT585">Unsupervised Learning, Recommenders, Reinforcement Learning ↗</a> from DeepLearning.AI</li>
+<li><b>AI development</b> · <a href="https://academy.claude.com/verify/14545dc7445edaa5ca274336d795605c">Building with the Claude API ↗</a> and <a href="https://www.linkedin.com/learning/certificates/de4c93b2ebd5790cc29e5932573a16543aca3c4b6d37f09873e3aa61ace4efb8">Microsoft Azure AI Essentials ↗</a></li>
+<li><b>Cybersecurity</b> · Deloitte Australia Cyber Job Simulation</li></ul></details></section>
+<section hidden id="Contact"><h2>What are you building?</h2><p><a href="mailto:ijainsparsh@gmail.com">ijainsparsh@gmail.com</a> · <a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/">LinkedIn ↗</a></p><button id="copy">Copy email</button></section>
 <section hidden id="Game"><h2>Catch Byte</h2><p id="score" aria-live="polite">Tap the cat five times.</p><div id="yard"><button id="catch" aria-label="Catch Byte"><img src="assets/mascot.svg" alt=""></button></div></section>
+<button id="patrol" aria-label="Play Catch Byte"><img src="assets/byte.svg" alt=""></button>
+<div class="social"><a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/linkedin.svg" height="28" alt="LinkedIn"></a>
+<a href="https://github.com/jainnsparsh?tab=repositories"><img src="assets/repos.svg" height="28" alt="Repositories"></a>
+<a href="mailto:ijainsparsh@gmail.com"><img src="assets/email.svg" height="28" alt="Email Sparsh"></a></div>
+<img src="assets/after-hours.svg" alt="Learn. Unlearn. Relearn.">
 <footer>Try the computer, plant, coffee or cat. <a href="https://open-meteo.com/">Weather by Open-Meteo</a></footer>
 </main>
-<script type="module" src="room.mjs"></script>
+<script type="module" src="room.mjs?v=2"></script>
 </html>
