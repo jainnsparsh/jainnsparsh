@@ -10,31 +10,30 @@
 
 I'm **Sparsh Jain**, a computer science undergrad. Most of my experiments start with *“Can we actually build this?”* For TraceMind, the next question was *“What happens at 5,000 records?”*
 
-<h3>
-  <a href="https://github.com/Rohankhulbe61/TraceMindAI">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/tracemind-compact.svg">
-      <img src="assets/tracemind.svg" width="100%" alt="TraceMind AI · Digital investigation · View code">
-    </picture>
-  </a>
-</h3>
-
-I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceMindAI/pull/31) to our team's investigation tool using Faster-Whisper and FFmpeg. Search for a phrase, click the timestamp and hear it in context. In our benchmark, my [graph view](https://github.com/Rohankhulbe61/TraceMindAI/pull/33) grouped **5,000 synthetic records into seven clusters**.
-
-<img src="assets/search.svg" width="20" align="absmiddle" alt=""> [Benchmark](https://github.com/Rohankhulbe61/TraceMindAI/blob/main/docs/graph-scalability/README.md) &nbsp;·&nbsp; [My merged PRs](https://github.com/Rohankhulbe61/TraceMindAI/pulls?q=is%3Apr+author%3Ajainnsparsh+is%3Amerged)
-
-<h3>
-  <a href="https://github.com/jainnsparsh/Permission-Sentinel-Web">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/permission-sentinel-compact.svg">
-      <img src="assets/permission-sentinel.svg" width="100%" alt="Permission Sentinel · Android security · View code">
-    </picture>
-  </a>
-</h3>
-
-**Why would a calculator need your microphone?** Our [ShadyCalc test case](https://github.com/jainnsparsh/Permission-Sentinel-Web/blob/main/sample_fixtures/shady_calc_manifest.xml#L14-L19) asks to read your texts and track your location, too. At CyberCup 6.0, our team built a local Android permission auditor in 24 hours. It flags requests that don't fit an app's purpose and explains its **0–100 risk score**.
-
-<img src="assets/calculator.svg" width="20" align="absmiddle" alt=""> [Android project](https://github.com/jainnsparsh/Permission-Sentinel-Android) &nbsp;·&nbsp; [CyberCup story](https://www.linkedin.com/feed/update/urn:li:activity:7517094760227057664/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohankhulbe61/TraceMindAI">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/tracemind-compact.svg">
+          <img src="assets/tracemind.svg" width="100%" alt="TraceMind AI · View code">
+        </picture>
+      </a>
+      <p>Search a recording like a document. I built timestamped transcript search and a graph view that grouped 5,000 synthetic records into seven clusters.</p>
+      <a href="https://github.com/Rohankhulbe61/TraceMindAI/pull/31">Transcript search ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jainnsparsh/Permission-Sentinel-Web">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/permission-sentinel-compact.svg">
+          <img src="assets/permission-sentinel.svg" width="100%" alt="Permission Sentinel · View code">
+        </picture>
+      </a>
+      <p>Why would a calculator need your microphone? Our CyberCup team built an Android permission auditor in 24 hours to flag mismatches like this.</p>
+      <a href="https://github.com/jainnsparsh/Permission-Sentinel-Web/blob/main/sample_fixtures/shady_calc_manifest.xml#L14-L19">Inspect ShadyCalc ↗</a>
+    </td>
+  </tr>
+</table>
 
 <h3>
   <picture>
@@ -57,8 +56,10 @@ I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceM
 </p>
 
 <details>
-<summary><img src="assets/chest.svg" width="26" align="absmiddle" alt=""> <strong>Design, events &amp; courses</strong></summary>
+<summary><img src="assets/chest.svg" width="26" align="absmiddle" alt=""> <strong>Project links, design &amp; courses</strong></summary>
 
+- **TraceMind AI** · [Graph view](https://github.com/Rohankhulbe61/TraceMindAI/pull/33), [benchmark](https://github.com/Rohankhulbe61/TraceMindAI/blob/main/docs/graph-scalability/README.md) and [my merged PRs](https://github.com/Rohankhulbe61/TraceMindAI/pulls?q=is%3Apr+author%3Ajainnsparsh+is%3Amerged)
+- **Permission Sentinel** · [Android project](https://github.com/jainnsparsh/Permission-Sentinel-Android) and [CyberCup story](https://www.linkedin.com/feed/update/urn:li:activity:7517094760227057664/)
 - **Design** · I worked on the [visual identity for USI-MUN 4.0](https://www.linkedin.com/feed/update/urn:li:activity:7523708879679954944/) as core graphics designer and a member of the secretariat.
 - **Hackathons** · Surakshit Bharat Innovation Challenge 2026, Amity CyberCup 6.0 and Adobe University Hackathon
 - **Machine learning** · [Unsupervised Learning, Recommenders, Reinforcement Learning](https://www.coursera.org/account/accomplishments/verify/RMD7T5JUT585) from DeepLearning.AI
