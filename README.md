@@ -44,7 +44,15 @@ I added [**Ctrl+F for audio and video**](https://github.com/Rohankhulbe61/TraceM
 </h3>
 
 <p align="center">
+  <img src="assets/analytics.svg" width="100%" alt="Developer stats · Public non-fork repositories, merged public PRs, stars and top languages by code bytes">
+</p>
+
+<p align="center">
   <img src="assets/activity.svg" width="100%" alt="GitHub activity over the past year · contributions, active days and longest streak with an animated contribution snake">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sparsh-jain-0a7b35383/"><img src="assets/cabinet.svg" width="100%" alt="Achievement cabinet · USI-MUN design, DeepLearning.AI coursework, Building with the Claude API and Azure AI Essentials"></a>
 </p>
 
 <details>

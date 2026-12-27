@@ -1,6 +1,8 @@
 name: Refresh GitHub activity
 on:
   schedule:
+    # India time: dawn, daylight, sunset and night.
+    - cron: '30 0,4,11,14 * * *'
     - cron: '23 2 * * *'
     # Retry later if GitHub skips or delays the first scheduled run.
     - cron: '37 6 * * *'
@@ -9,6 +11,8 @@ on:
 permissions:
   contents: write
 
+concurrency: profile-artwork
+
 jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
@@ -16,15 +20,24 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
+      - name: Select skyline for India time
+        run: node .github/skyline.mjs
+      - name: Publish changed skyline
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/banner.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Change skyline for India time" -- assets/banner.svg
+            git push origin HEAD:main
+          fi
       - name: Render contribution calendar
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/activity.mjs
       - name: Publish changed artwork
         run: |
-          git add -- assets/activity.svg
+          git add -- assets/activity.svg assets/analytics.svg
           if git diff --cached --quiet; then exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh contribution calendar" -- assets/activity.svg
+          git commit -m "Refresh activity and developer stats" -- assets/activity.svg assets/analytics.svg
           git push origin HEAD:main
