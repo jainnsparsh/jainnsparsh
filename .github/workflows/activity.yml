@@ -1,8 +1,8 @@
 name: Refresh GitHub activity
 on:
   schedule:
-    # India time: dawn, daylight, sunset and night.
-    - cron: '30 * * * *'
+    # :30 UTC hits each IST hour. Retry between hours if a run is missed.
+    - cron: '07,22,30,45 * * * *'
     - cron: '23 2 * * *'
     # Retry later if GitHub skips or delays the first scheduled run.
     - cron: '37 6 * * *'
@@ -16,6 +16,8 @@ concurrency: profile-artwork
 jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
+    env:
+      UPDATE_ACTIVITY: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '23 2 * * *' || github.event.schedule == '37 6 * * *' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -32,12 +34,12 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Render contribution calendar
-        if: github.event.schedule != '30 * * * *'
+        if: env.UPDATE_ACTIVITY == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/activity.mjs
       - name: Publish changed artwork
-        if: github.event.schedule != '30 * * * *'
+        if: env.UPDATE_ACTIVITY == 'true'
         run: |
           git add -- assets/activity.svg
           if git diff --cached --quiet; then exit 0; fi
